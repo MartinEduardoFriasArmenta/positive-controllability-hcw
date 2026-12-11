@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Code for: Minimal input cardinality and actuator selection for positive controllability of linear systems"
+type: software
+license: MIT
+authors:
+  - family-names: "Frías-Armenta"
+    given-names: "Martín-Eduardo"
+    affiliation: "Universidad de Sonora"
+  - family-names: "Verduzco"
+    given-names: "Fernando"
+    affiliation: "Universidad de Sonora"
+  - family-names: "Alvarez-Parrilla"
+    given-names: "Alvaro"
+    affiliation: "Grupo Alximia SA de CV"
+  - family-names: "Yee-Romero"
+    given-names: "Carlos"
+    affiliation: "Universidad Autónoma de Baja California"
+preferred-citation:
+  type: unpublished
+  title: "Minimal input cardinality and actuator selection for positive controllability of linear systems"
+  notes: "Manuscript submitted for publication"
+  year: 2026
+  authors:
+    - family-names: "Frías-Armenta"
+      given-names: "Martín-Eduardo"
+    - family-names: "Verduzco"
+      given-names: "Fernando"
+    - family-names: "Alvarez-Parrilla"
+      given-names: "Alvaro"
+    - family-names: "Yee-Romero"
+      given-names: "Carlos"

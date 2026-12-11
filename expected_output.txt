@@ -1,0 +1,28 @@
+omega = 1.1264e-03 rad/s, period = 92.97 min
+
+Table 2: positively controllable subsets of {+-x,+-y,+-z}
+  |S|=1: 0  []
+  |S|=2: 0  []
+  |S|=3: 2  [['+y', '+z', '-y'], ['+y', '-y', '-z']]
+  |S|=4: 5  
+  |S|=5: 4  
+  |S|=6: 1  
+  loss of +x: still positively controllable = True
+  loss of +y: still positively controllable = False
+  loss of +z: still positively controllable = True
+  loss of -x: still positively controllable = True
+  loss of -y: still positively controllable = False
+  loss of -z: still positively controllable = True
+
+Table 3: minimum-Delta-v transfer
+  six thrusters   Prop. 7.1 satisfied = True   total dv = 0.267 m/s
+  {+y,-y,+z}      Prop. 7.1 satisfied = True   total dv = 0.267 m/s
+  V pair 15 deg   Prop. 7.1 satisfied = True   total dv = 0.762 m/s
+  V pair 30 deg   Prop. 7.1 satisfied = True   total dv = 0.468 m/s
+  V pair 45 deg   Prop. 7.1 satisfied = True   total dv = 0.413 m/s
+  V pair 60 deg   Prop. 7.1 satisfied = True   total dv = 0.471 m/s
+  {+y,-y}         Prop. 7.1 satisfied = False  total dv = infeasible
+  {+y,+z}         Prop. 7.1 satisfied = False  total dv = infeasible
+
+Corollary 7.3: failures under random misalignment < 29.9 deg: 0/20000
+Figure written to fig1_hcw_maneuver.pdf
